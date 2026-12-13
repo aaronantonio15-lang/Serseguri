@@ -1,0 +1,264 @@
+/* =====================================================
+   1. CONFIGURACION GENERAL DE LA PAGINA
+===================================================== */
+
+/* El asterisco (*) selecciona TODOS los elementos HTML.
+   Esto permite aplicar una configuracion general. */
+
+* {
+    /* Incluye el padding y el borde dentro del ancho
+       total de cada elemento.
+       Facilita calcular los tamaños de los elementos. */
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   2. BODY: CUERPO COMPLETO DE LA PAGINA
+===================================================== */
+
+body {
+
+    /* Elimina el margen que el navegador agrega
+       automaticamente alrededor de la pagina. */
+    margin: 0;
+
+    /* Agrega un espacio interior de 20px
+       alrededor del contenido del body. */
+    padding: 20px;
+
+    /* Define el tipo de letra que utilizara la pagina.
+       Si Arial no esta disponible, utiliza sans-serif. */
+    font-family: Arial, sans-serif;
+
+    /* Establece el color de fondo de toda la pagina.
+       Puedes utilizar nombres de colores o codigos HEX. */
+    background-color: #f2f2f2;
+
+    /* Define el color general de los textos. */
+    color: #222222;
+
+    /* Centra horizontalmente los textos y elementos
+       de texto que heredan esta propiedad. */
+    text-align: center;
+
+}
+
+
+/* =====================================================
+   3. HEADER: ENCABEZADO DE LA PAGINA
+===================================================== */
+
+header {
+
+    /* Cambia el color de fondo del encabezado.
+       Este codigo HEX representa un azul oscuro. */
+    background-color: #1c2b3a;
+
+    /* Cambia el color del texto del encabezado a blanco. */
+    color: white;
+
+    /* Crea un espacio interior de 25px.
+       Separa el texto de los bordes del encabezado. */
+    padding: 25px;
+
+    /* Redondea las cuatro esquinas del encabezado.
+       Cuanto mayor sea el numero, mas redondeado sera. */
+    border-radius: 10px;
+
+    /* Agrega 20px de espacio debajo del encabezado.
+       Separa el header del siguiente elemento. */
+    margin-bottom: 20px;
+
+}
+
+
+/* =====================================================
+   4. NAV: MENU DE NAVEGACION
+===================================================== */
+
+nav {
+
+    /* Establece el color de fondo del menu. */
+    background-color: #34495e;
+
+    /* Agrega espacio interior alrededor de los enlaces. */
+    padding: 15px;
+
+    /* Redondea las esquinas del menu. */
+    border-radius: 10px;
+
+    /* Separa el menu del contenido que viene debajo. */
+    margin-bottom: 20px;
+
+}
+
+
+/* =====================================================
+   5. NAV A: ENLACES DEL MENU
+===================================================== */
+
+/* Selecciona solamente las etiquetas <a>
+   que se encuentran dentro de <nav>. */
+
+nav a {
+
+    /* Cambia el color de los enlaces a blanco. */
+    color: white;
+
+    /* Elimina el subrayado que tienen los enlaces
+       por defecto en el navegador. */
+    text-decoration: none;
+
+    /* Agrega 15px de espacio a izquierda y derecha
+       de cada enlace. El primer valor es vertical
+       y el segundo es horizontal. */
+    margin: 0 15px;
+
+    /* Coloca el texto de los enlaces en negrita. */
+    font-weight: bold;
+
+}
+
+
+/* =====================================================
+   6. MAIN: CONTENIDO PRINCIPAL
+===================================================== */
+
+main {
+
+    /* Establece un ancho maximo de 1000px.
+       El contenido no crecera mas alla de ese ancho. */
+    max-width: 1000px;
+
+    /* El primer valor elimina el margen superior e inferior.
+       AUTO permite centrar el contenedor horizontalmente. */
+    margin: 0 auto;
+
+    /* Establece el fondo del contenido principal en blanco. */
+    background-color: white;
+
+    /* Agrega 30px de espacio interior.
+       Evita que el contenido quede pegado a los bordes. */
+    padding: 30px;
+
+    /* Redondea las esquinas del contenedor principal. */
+    border-radius: 10px;
+
+}
+
+
+/* =====================================================
+   7. SECTION: SECCIONES DE CONTENIDO
+===================================================== */
+
+/* Selecciona todas las etiquetas <section> de la pagina. */
+
+section {
+
+    /* Agrega 35px de espacio debajo de cada seccion. */
+    margin-bottom: 35px;
+
+    /* Agrega 20px de espacio dentro de cada seccion. */
+    padding: 20px;
+
+    /* Agrega una linea inferior de 1px.
+       SOLID significa que la linea es continua.
+       #ddd representa un gris claro. */
+    border-bottom: 1px solid #dddddd;
+
+}
+
+
+/* =====================================================
+   8. H1: TITULO PRINCIPAL
+===================================================== */
+
+h1 {
+
+    /* Establece el tamaño del titulo en 32px. */
+    font-size: 32px;
+
+}
+
+
+/* =====================================================
+   9. H2: SUBTITULOS
+===================================================== */
+
+h2 {
+
+    /* Cambia el color de los subtitulos. */
+    color: #1c2b3a;
+
+    /* Agrega 20px de espacio debajo de cada subtitulo. */
+    margin-bottom: 20px;
+
+}
+
+
+/* =====================================================
+   10. P: PARRAFOS DE TEXTO
+===================================================== */
+
+p {
+
+    /* Establece el tamaño de los parrafos en 16px. */
+    font-size: 16px;
+
+    /* Establece la altura de cada linea.
+       1.6 significa 1.6 veces el tamaño de la letra.
+       Mejora la lectura de los parrafos. */
+    line-height: 1.6;
+
+}
+
+
+/* =====================================================
+   11. IMG: IMAGENES
+===================================================== */
+
+img {
+
+    /* Permite que la imagen ocupe como maximo
+       el 100% del ancho de su contenedor.
+       Evita que se salga de la pantalla. */
+    max-width: 100%;
+
+    /* Mantiene la proporcion original de la imagen.
+       AUTO evita que se deforme. */
+    height: auto;
+
+    /* Redondea las esquinas de las imagenes. */
+    border-radius: 8px;
+
+}
+
+
+/* =====================================================
+   12. FOOTER: PIE DE PAGINA
+===================================================== */
+
+footer {
+
+    /* Establece el fondo del pie de pagina. */
+    background-color: #1c2b3a;
+
+    /* Cambia el color de los textos a blanco. */
+    color: white;
+
+    /* Agrega espacio interior de 20px. */
+    padding: 20px;
+
+    /* Separa el footer del elemento anterior. */
+    margin-top: 20px;
+
+    /* Redondea las esquinas del pie de pagina. */
+    border-radius: 10px;
+
+}
+
+
+/* =====================================================
+   FIN DE LOS ESTILOS GENERALES
+===================================================== */

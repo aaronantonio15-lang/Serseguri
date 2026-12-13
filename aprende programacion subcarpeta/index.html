@@ -1,20 +1,394 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<!DOCTYPE html> <!-- DOCTYPE: Declaracion del tipo de documento. Indica que el documento es un archivo HTML5. -->
+<html lang="en"> <!-- HTML: Lenguaje de Marcado de Hipertexto. Lenguaje de programacion para crear paginas web. -->
+
+<head> <!-- HEAD: Contiene la informacion y configuracionde la pagina web. No es contenido visibledirectamente dentro de la pagina. -->
+    <meta charset="UTF-8"> <!-- META: Define la codificacion de caracteres del documento. UTF-8 es una codificacion de caracteres que soporta la mayoria de los idiomas y simbolos del mundo. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- META: Define la configuracion de la ventana de visualizacion.width=device-width establece el ancho de la ventana de visualizacion igual al ancho del dispositivo.-->
+    <title>Manual completo de HTML</title> <!--TITULO DE LA PESTAÑA-->
+    <link rel="stylesheet" href="style.css"> <!-- LINK: Enlaza un archivo externo de estilos CSS. -->
 </head>
-<body>
-    <h1>hola</h1>
-    <h2>adios</h2>
-<!-- esatas son negriatas en 2 modos distintos-->
-    <h1>este texto esta en<strong>negrita</strong></h1>
-    <h1>este texto tambien esta en <b>negrita</b></h1>
-    <!--agregue cursiva-->
-    <h1>esta en una <em>cursiva</em></h1>
     
-    <h1>esto lo hice desde el celular</h1>
+<!-- HEADER:ENCABEZADO Es un contenedorSe utiliza para crear el encabezado de una página o de una sección.Dentro de él puedes colocar títulos, logotipos, menús, imágenes, etc. -->
+    <header>
+        <h1>Header: Encabezado</h1>
+        <p>Esta es la cabecera de una pagina web.</p>
+    </header>
+    
+    <!-- MENU DE NAVEGACION -->
+    <nav>
+        <a href="#texto">Texto</a> |
+        <a href="#listas">Listas</a> |
+        <a href="#tablas">Tablas</a> |
+        <a href="#formularios">Formularios</a>
+    </nav>    
+<body> <!-- BODY: Contiene el contenido visible de la pagina web. -->
+
+        <!-- SECCION -->
+        <section>
+            <h2>Section: Seccion de contenido</h2>
+            <p>Esta etiqueta permite dividir el contenido en secciones.</p>
+        </section>
+        
+        <!-- ARTICULO -->
+        <article>
+            <h2>Article: Articulo independiente</h2>
+            <p>Se utiliza para contenido que tiene sentido por si solo.</p>
+        </article>
+
+        <!-- CONTENIDO COMPLEMENTARIO -->
+        <aside>
+            <h2>Aside: Contenido complementario</h2>
+            <p>Informacion adicional de la pagina.</p>
+        </aside>
+        
+        <!-- CONTENEDOR GENERICO -->
+        <div>
+            <h2>Div: Contenedor generico</h2>
+            <p>Sirve para agrupar elementos HTML.</p>
+        </div>
+        
+        <!-- CITA EN BLOQUE -->
+        <blockquote>
+            Aprender HTML es el primer paso para crear paginas web.
+        </blockquote>
+
+        <!-- CITA CORTA -->
+        <p>Como dice el dicho: <q>El conocimiento es poder.</q></p>
+    
+        
+        <main> <!-- MAIN: Contenedor que identifica exclusivamente el contenido principal de la pagina. -->
+
+
+        <!-- ====================================== -->
+        <!-- 3. ETIQUETAS DE ENLACES E IMAGENES -->
+        <!-- ====================================== -->
+
+        <section id="enlaces">
+
+            <h2>ENLACES E IMAGENES</h2>
+
+            <!-- ENLACE A UNA PAGINA EXTERNA -->
+            <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">
+                Visitar Google
+            </a>
+
+            <!-- IMAGEN -->
+            <figure>
+                <img src="programacion-infancia-1024x512.jpg.webp" alt="Imagen de ejemplo" width="300">
+                <figcaption>NIños aprendiendo Programacion <br> (Descripcion de la imagen).</figcaption> <!-- DESCRIPCION DE LA IMAGEN -->
+            </figure>
+
+            <!-- IMAGEN ADAPTABLE -->
+            <picture>
+                <source media="(max-width: 600px)" srcset="imagen-movil.jpg">
+                <img src="programacion-ninos-330x220.jpg.webp" alt="Imagen adaptable" width="300">
+            </picture>
+
+        </section>  
+        
+        <!-- ====================================== -->
+        <!-- 4. ETIQUETAS DE LISTAS -->
+        <!-- ====================================== -->
+
+        <section id="listas">
+
+            <h2>ETIQUETAS DE LISTAS</h2>
+
+            <!-- LISTA DESORDENADA -->
+            <h3>Lista desordenada</h3>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <!-- LISTA ORDENADA -->
+            <h3>Lista ordenada</h3>
+
+            <ol>
+                <li>Primer paso</li>
+                <li>Segundo paso</li>
+                <li>Tercer paso</li>
+            </ol>
+
+            <!-- LISTA DE DEFINICIONES -->
+            <h3>Lista de definiciones</h3>
+
+            <dl>
+                <dt>HTML</dt>
+                <dd>Lenguaje de marcado para paginas web.</dd>
+
+                <dt>CSS</dt>
+                <dd>Lenguaje para diseñar paginas web.</dd>
+            </dl>
+
+        </section>
+
+        <!-- ====================================== -->
+        <!-- 5. ETIQUETAS DE FORMULARIOS -->
+        <!-- ====================================== -->
+
+        <section id="formularios">
+
+            <h2>ETIQUETAS DE FORMULARIOS</h2>
+
+            <!-- FORMULARIO -->
+            <form action="#" method="get">
+
+                <!-- AGRUPACION DE CAMPOS -->
+                <fieldset>
+
+                    <!-- TITULO DEL GRUPO -->
+                    <legend>Datos personales</legend>
+
+                    <!-- CAMPO DE TEXTO -->
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre">
+
+                    <br><br>
+
+                    <!-- CORREO ELECTRONICO -->
+                    <label for="correo">Correo:</label>
+                    <input type="email" id="correo" name="correo">
+
+                    <br><br>
+
+                    <!-- CONTRASEÑA -->
+                    <label for="clave">Contraseña:</label>
+                    <input type="password" id="clave" name="clave">
+
+                    <br><br>
+
+                    <!-- NUMERO -->
+                    <label for="edad">Edad:</label>
+                    <input type="number" id="edad" name="edad">
+
+                    <br><br>
+
+                    <!-- FECHA -->
+                    <label for="fecha">Fecha:</label>
+                    <input type="date" id="fecha" name="fecha">
+
+                    <br><br>
+
+                    <!-- CASILLA DE VERIFICACION -->
+                    <label>
+                        <input type="checkbox" name="aceptar">
+                        Acepto las condiciones.
+                    </label>
+
+                    <br><br>
+
+                    <!-- BOTONES DE OPCION -->
+                    <label>
+                        <input type="radio" name="turno" value="dia">
+                        Turno de dia
+                    </label>
+
+                    <label>
+                        <input type="radio" name="turno" value="noche">
+                        Turno de noche
+                    </label>
+
+                    <br><br>
+
+                    <!-- LISTA DESPLEGABLE -->
+                    <label for="ciudad">Ciudad:</label>
+
+                    <select id="ciudad" name="ciudad">
+                        <option value="">Seleccionar</option>
+                        <option value="angol">Angol</option>
+                        <option value="collipulli">Collipulli</option>
+                        <option value="chimbarongo">Chimbarongo</option>
+                        <option value="Muy muy lejano">Muy muy lejano</option>
+                        <option value="Springfield">Springfield</option>
+                        <option value="Dimmsdale">Dimmsdale</option>
+                    </select>
+
+                    <br><br>
+
+                    <!-- AREA DE TEXTO -->
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" cols="30"></textarea>
+
+                    <br><br>
+
+                    <!-- BOTON -->
+                    <button type="submit">Enviar formulario</button>
+
+                    <button type="reset">Limpiar</button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+        
+        <!-- ====================================== -->
+        <!-- 6. ETIQUETAS DE TABLAS -->
+        <!-- ====================================== -->
+
+        <section id="tablas">
+
+            <h2>ETIQUETAS DE TABLAS</h2>
+
+            <!-- TABLA -->
+            <table border="1">
+
+                <!-- TITULO DE LA TABLA -->
+                <caption>Personal de seguridad</caption>
+
+                <!-- ENCABEZADO -->
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Cargo</th>
+                        <th>Turno</th>
+                    </tr>
+                </thead>
+
+                <!-- CONTENIDO -->
+                <tbody>
+                    <tr>
+                        <td>Aaron</td>
+                        <td>Supervisor</td>
+                        <td>Dia</td>
+                    </tr>
+
+                    <tr>
+                        <td>Mauricio</td>
+                        <td>Guardia</td>
+                        <td>Noche</td>
+                    </tr>
+                </tbody>
+
+                <!-- PIE DE TABLA -->
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Total: 2 trabajadores</td>
+                        <td colspan="2">total 24 horas </td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+        </section>
+        
+        <!-- ========================================= -->
+        <!-- 7. ETIQUETAS MULTIMEDIA AUDIO VIDEO ETC...-->
+        <!-- ========================================= -->
+
+        <section id="multimedia">
+
+            <h2>ETIQUETAS MULTIMEDIA</h2>
+
+            <!-- AUDIO -->
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Tu navegador no soporta audio.
+            </audio>
+
+            <br><br>
+
+            <!-- VIDEO -->
+            <video width="400" controls>
+                <source src="video.mp4" type="video/mp4">
+                Tu navegador no soporta video.
+            </video>
+
+            <br><br>
+
+            <!-- SUBTITULOS DE VIDEO -->
+            <video width="400" controls>
+                <source src="video.mp4" type="video/mp4">
+
+                <track src="subtitulos.vtt"
+                    kind="subtitles"
+                    srclang="es"
+                    label="Español">
+            </video>
+
+            <br><br>
+
+            <!-- PAGINA EXTERNA INSERTADA -->
+            <iframe
+                src="https://example.com"
+                width="400"
+                height="250"
+                title="Pagina externa">
+            </iframe>
+
+            <!-- AREA DE DIBUJO -->
+            <canvas id="miCanvas" width="300" height="150">
+                Tu navegador no soporta canvas.
+            </canvas>
+
+            <!-- GRAFICO VECTORIAL -->
+            <svg width="200" height="100" viewBox="0 0 200 100">
+                <circle cx="50" cy="50" r="40" fill="blue" />
+                <rect x="110" y="10" width="70" height="70" fill="red" />
+            </svg>
+
+        </section>        
+        <p>
+
+    <!-- esatas son negriatas en 2 modos distintos-->
+    <h2>esto es una  <strong>negrita</strong></h2>
+    <h2>esto es una <b>negrita</b></h2>
+    <!--cursiva-->
+    <h2>esto es un  una <em>cursiva</em></h2>
+    <!--subrayado-->
+    <h2>esto es un  un <u>subrayado</u></h2>
+    <!--tachado-->
+    <h2>esto es un  un <s>tachado</s></h2>
+    <!-- resaltado-->
+    <h2>esto es un  un <mark>resaltado</mark></h2>
+    <!-- esto es un texto en mayusculas-->
+    <h2>esto es un  <small>minusculas</small></h2>
+    <!-- esto es un texto en mayusculas-->
+    <h2>esto es un  <big>mayusculas</big></h2>
+    <!-- texto en subíndice -->
+    <h2>H<sub>2</sub>O</h2>
+    <!-- texto en superíndice -->
+    <h2>10<sup>2</sup> = 100</h2>
+    <!-- texto de código -->
+    <h2>La etiqueta <code>&lt;p&gt;</code> crea un párrafo</h2>
+    <!-- esto es un texto en mayusculas-->
+    <h2>esto es un  <kbd>teclado</kbd></h2>
+    <!-- esto es un texto en mayusculas-->
+    <h2>esto es un  <var>variable</var></h2>
+    <!-- esto es un texto en mayusculas-->
+    <h2>esto es un  <samp>muestra</samp></h2>
+    <!-- esto es un texto en mayusculas-->
+    <h2>esto es un  <cite>cita</cite></h2>
+    <!-- esto es un texto en mayusculas-->
+    <h2>esto es un  <dfn>definicion</dfn></h2>
+    <!-- separador horizontal -->
+    <hr>
+    <!-- salto de linea-->
+    <br>
+    <!-- texto insertado -->
+    <h2>Precio nuevo: <ins>$15.000</ins></h2>
+    <!-- texto preformateado -->
+    <pre>
+    Primera línea
+        Segunda línea
+            Tercera línea
+    </pre>
+
+
+    </main>
+        </p>
+    <!-- ====================================== -->
+    <!-- 8. PIE DE PAGINA -->
+    <!-- ====================================== -->
+
+    <footer>
+        <hr>
+        <p>Manual de HTML - Practica de etiquetas.</p>
+        <p>Todos los derechos reservados.</p>
+    </footer>
 </body>
 </html>
     
